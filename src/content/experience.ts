@@ -32,7 +32,8 @@ export const experiences: ExperienceItem[] = [
       {
         text: "Implemented",
         highlight: "Split Payments",
-        suffix: " and",
+        suffix:
+          " to support modular banking flows and improve reuse across the experience.",
       },
       {
         text: "Implemented",
@@ -43,7 +44,8 @@ export const experiences: ExperienceItem[] = [
       {
         text: "Contributed to a",
         highlight: "micro-frontend",
-        suffix: " architecture and",
+        suffix:
+          " architecture that enabled dynamic, configuration-driven banking experiences.",
       },
       {
         text: "Built secure field rendering and native–web communication layers to support complex banking journeys with strong reliability and flexibility.",
@@ -108,7 +110,8 @@ export const experiences: ExperienceItem[] = [
       {
         text: "Developed reusable",
         highlight: "React",
-        suffix: " and",
+        suffix:
+          " components that improved maintainability and accelerated delivery across banking workflows.",
       },
       {
         text: "Developed reusable",
@@ -125,13 +128,14 @@ export const experiences: ExperienceItem[] = [
       {
         text: "Delivered features such as",
         highlight: "Save as Draft",
-        suffix: ",",
+        suffix:
+          " to make account workflows more flexible and improve completion rates.",
       },
       {
         text: "Delivered features such as",
         highlight: "Auto Pay",
         suffix:
-          ", secure OTP authentication, and dynamic form validation to improve user flow and reduce drop-off.",
+          " and secure OTP authentication, along with dynamic form validation to improve user flow and reduce drop-off.",
       },
       {
         text: "Implemented search, filtering, and pagination for large document collections, significantly improving user efficiency.",
@@ -139,12 +143,12 @@ export const experiences: ExperienceItem[] = [
       {
         text: "Wrote and maintained unit tests using",
         highlight: "Jest",
-        suffix: " and",
+        suffix: " to improve component reliability and reduce regressions.",
       },
       {
         text: "Wrote and maintained unit tests using",
         highlight: "React Testing Library",
-        suffix: " to improve reliability and reduce regressions.",
+        suffix: " to strengthen frontend confidence and support faster releases.",
       },
     ],
     technologies: [

@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Github, Linkedin, Twitter, Mail } from "lucide-react";
+import { Github, Linkedin, Mail, Phone } from "lucide-react";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -10,22 +10,22 @@ export function Footer() {
     {
       label: "GitHub",
       icon: <Github size={24} />,
-      href: "https://github.com",
+      href: "https://github.com/Goutam-Koturti",
     },
     {
       label: "LinkedIn",
       icon: <Linkedin size={24} />,
-      href: "https://linkedin.com",
-    },
-    {
-      label: "Twitter",
-      icon: <Twitter size={24} />,
-      href: "https://twitter.com",
+      href: "https://linkedin.com/in/goutam-koturti",
     },
     {
       label: "Email",
       icon: <Mail size={24} />,
-      href: "mailto:hello@example.com",
+      href: "mailto:goutam.koturti@gmail.com",
+    },
+    {
+      label: "Phone",
+      icon: <Phone size={24} />,
+      href: "tel:+918984088700",
     },
   ];
 

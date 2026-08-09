@@ -8,6 +8,7 @@ import { SkillsSection } from "@/sections/Skills";
 import { ProjectsSection } from "@/sections/Projects";
 import { ExperienceSection } from "@/sections/Experience";
 import { TestimonialsSection } from "@/sections/Testimonials";
+import { ContactLinksSection } from "@/sections/ContactLinks";
 import { Footer } from "@/sections/Footer";
 
 export default function Home() {
@@ -25,6 +26,7 @@ export default function Home() {
       <ExperienceSection />
       <ProjectsSection />
       <TestimonialsSection />
+      <ContactLinksSection />
       <Footer />
     </main>
   );
