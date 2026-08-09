@@ -26,7 +26,8 @@ export const experiences: ExperienceItem[] = [
       {
         text: "Developed a reusable",
         highlight: "Wallets",
-        suffix: " component used across multiple banking flows, improving consistency and reducing implementation effort.",
+        suffix:
+          " component used across multiple banking flows, improving consistency and reducing implementation effort.",
       },
       {
         text: "Implemented",
@@ -36,7 +37,8 @@ export const experiences: ExperienceItem[] = [
       {
         text: "Implemented",
         highlight: "Pay with Points",
-        suffix: " features using modular React components for enterprise-scale reuse.",
+        suffix:
+          " features using modular React components for enterprise-scale reuse.",
       },
       {
         text: "Contributed to a",
@@ -71,7 +73,8 @@ export const experiences: ExperienceItem[] = [
       {
         text: "Built high-performance React components capable of handling",
         highlight: "10,000+",
-        suffix: " records using virtual scrolling, efficient pagination, and optimized state management.",
+        suffix:
+          " records using virtual scrolling, efficient pagination, and optimized state management.",
       },
       {
         text: "Developed intuitive interfaces for configuring complex conditional rules across multiple carriers, improving usability for healthcare teams.",
@@ -79,13 +82,20 @@ export const experiences: ExperienceItem[] = [
       {
         text: "Implemented robust",
         highlight: "form validation",
-        suffix: ", inline error handling, and accessible UI patterns to improve data accuracy and usability.",
+        suffix:
+          ", inline error handling, and accessible UI patterns to improve data accuracy and usability.",
       },
       {
         text: "Partnered with product, backend, and UX teams to define data-driven UI logic and deliver a scalable, responsive experience.",
       },
     ],
-    technologies: ["React", "Virtual Scrolling", "Accessibility", "Jest", "Pagination"],
+    technologies: [
+      "React",
+      "Virtual Scrolling",
+      "Accessibility",
+      "Jest",
+      "Pagination",
+    ],
   },
   {
     id: 3,
@@ -103,12 +113,14 @@ export const experiences: ExperienceItem[] = [
       {
         text: "Developed reusable",
         highlight: "Next.js",
-        suffix: " components, reducing maintenance overhead by 30% and accelerating delivery speed.",
+        suffix:
+          " components, reducing maintenance overhead by 30% and accelerating delivery speed.",
       },
       {
         text: "Optimized application performance and load times by",
         highlight: "20–30%",
-        suffix: " through lazy loading, efficient rendering, and caching strategies.",
+        suffix:
+          " through lazy loading, efficient rendering, and caching strategies.",
       },
       {
         text: "Delivered features such as",
@@ -118,7 +130,8 @@ export const experiences: ExperienceItem[] = [
       {
         text: "Delivered features such as",
         highlight: "Auto Pay",
-        suffix: ", secure OTP authentication, and dynamic form validation to improve user flow and reduce drop-off.",
+        suffix:
+          ", secure OTP authentication, and dynamic form validation to improve user flow and reduce drop-off.",
       },
       {
         text: "Implemented search, filtering, and pagination for large document collections, significantly improving user efficiency.",
@@ -134,6 +147,12 @@ export const experiences: ExperienceItem[] = [
         suffix: " to improve reliability and reduce regressions.",
       },
     ],
-    technologies: ["React", "Next.js", "Tailwind CSS", "Testing", "Performance"],
+    technologies: [
+      "React",
+      "Next.js",
+      "Tailwind CSS",
+      "Testing",
+      "Performance",
+    ],
   },
 ];

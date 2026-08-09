@@ -4,7 +4,19 @@ import { motion } from "framer-motion";
 import { useScrollReveal } from "@/hooks/useScrollAnimations";
 import { useRef, useEffect, useState } from "react";
 import { SectionHeading } from "@/components/SectionHeading";
-import { experiences } from "@/content/experience";
+import { experiences, type ExperienceAchievement } from "@/content/experience";
+
+function AchievementText({ achievement }: { achievement: ExperienceAchievement }) {
+  const { text, highlight, suffix } = achievement;
+
+  return (
+    <span>
+      {text}
+      {highlight ? <span className="font-semibold text-white"> {highlight}</span> : null}
+      {suffix}
+    </span>
+  );
+}
 
 export function ExperienceSection() {
   const containerRef = useScrollReveal();
@@ -178,9 +190,7 @@ export function ExperienceSection() {
                           <span className="text-blue-400 mt-1 text-base">
                             →
                           </span>
-                          <span
-                            dangerouslySetInnerHTML={{ __html: achievement }}
-                          />
+                          <AchievementText achievement={achievement} />
                         </motion.li>
                       ))}
                     </ul>
